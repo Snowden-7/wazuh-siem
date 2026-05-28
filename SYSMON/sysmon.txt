@@ -1,0 +1,14 @@
+sysmon.exe -accepteula -i sysmonconfig-export 
+
+Verifyt
+sysmon.exe -c
+
+file Loc: prog(x86)\ossec\ossec.conf
+ 
+<localfile>
+<log_format>eventchannel</log_format>
+<location>Microsoft-Windows-Sysmon/Operational</location>
+</localfile>
+
+
+
